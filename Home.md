@@ -1,6 +1,7 @@
 * powershell 환경변수 추가
 
 * Django 프로젝트 생성
+
 `django-admin startproject config .`
 
 * ImportError: DLL load failed while importing _sqlite3 발생시
