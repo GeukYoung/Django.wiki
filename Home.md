@@ -1,4 +1,7 @@
 * powershell 환경변수 추가
+![image](https://github.com/GeukYoung/Django/assets/113483400/48e68b47-1ef8-4951-b984-279a5477a0bc)
+![image](https://github.com/GeukYoung/Django/assets/113483400/adad4cb2-4916-4b31-b7df-2a4fb292a682)
+
 
 * Django 프로젝트 생성
 
