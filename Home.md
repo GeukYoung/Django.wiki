@@ -1,4 +1,4 @@
-## VScode 가상환경 설정
+# VScode 가상환경 설정
 
 powershell 환경변수 추가
 
@@ -9,15 +9,31 @@ powershell 환경변수 추가
 
 `C:\파일경로> python -m venv 폴더이름`
 
-## Django 프로젝트 시작하기
+# Django 프로젝트 만들기
 
-프로젝트 생성
+1. 프로젝트 생성
 
 `django-admin startproject config .`
 
-Django 실행
+2. Django 실행
+
+`python manage.py makemigrations`
+
+`python manage.py migrate`
 
 `python manage.py runserver`
 
 ### 오류 발생시(DLL load failed)
 https://dduniverse.tistory.com/entry/ImportError-DLL-load-failed-while-importing-sqlite3-%EC%A7%80%EC%A0%95%EB%90%9C-%EB%AA%A8%EB%93%88%EC%9D%84-%EC%B0%BE%EC%9D%84-%EC%88%98-%EC%97%86%EC%8A%B5%EB%8B%88%EB%8B%A4
+
+# 앱 생성하기
+
+1. 앱 생성
+
+`django-admin startapp 앱이름`
+
+2. 주소 맵핑
+urls.py 주소 맵핑
+
+3. sql viewer
+https://sqlitebrowser.org/dl/
