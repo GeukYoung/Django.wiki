@@ -9,6 +9,10 @@ powershell 환경변수 추가
 
 `C:\파일경로> python -m venv 폴더이름`
 
+Python:인터프리터 선택 -> 가상 python
+
+powershell에서 (가상환경이름) 출력 확인
+
 # Django 프로젝트 만들기
 
 1. 프로젝트 생성
