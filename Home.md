@@ -54,5 +54,9 @@ https://dduniverse.tistory.com/entry/ImportError-DLL-load-failed-while-importing
     path('common/', include('common.urls')),
 ]`
 
+3. 새로 생성한 앱 폴더내 urls.py 생성
+
+`app_name = 'common' urlpatterns = []`
+
 3. sql viewer
 https://sqlitebrowser.org/dl/
