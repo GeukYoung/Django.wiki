@@ -40,6 +40,12 @@ https://dduniverse.tistory.com/entry/ImportError-DLL-load-failed-while-importing
 
 `django-admin startapp 앱이름`
 
+2. config/settings.py의 INSTALLED_APPS에서 해당 앱 등록
+
+`INSTALLED_APPS = [
+    'common.apps.CommonConfig',
+    "pybo.apps.PyboConfig",`
+
 2. 주소 맵핑
 urls.py 주소 맵핑
 
