@@ -13,6 +13,10 @@ Python:인터프리터 선택 -> 가상 python
 
 powershell에서 (가상환경이름) 출력 확인
 
+장고 shell 실행 (디버그환경)
+
+`python manage.py shell`
+
 # Django 프로젝트 만들기
 
 1. 프로젝트 생성
