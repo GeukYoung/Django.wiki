@@ -44,10 +44,15 @@ https://dduniverse.tistory.com/entry/ImportError-DLL-load-failed-while-importing
 
 `INSTALLED_APPS = [
     'common.apps.CommonConfig',
-    "pybo.apps.PyboConfig",`
+    "pybo.apps.PyboConfig", ...`
 
-2. 주소 맵핑
-urls.py 주소 맵핑
+2. config/urls.py에 주소 맵핑
+
+`urlpatterns = [
+    path("admin/", admin.site.urls),
+    path('pybo/', include('pybo.urls')),
+    path('common/', include('common.urls')),
+]`
 
 3. sql viewer
 https://sqlitebrowser.org/dl/
