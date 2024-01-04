@@ -77,7 +77,7 @@ Gunicorn 재시작
 
 `sudo systemctl status mysite.service`
 
-Nginx 재시작
+Nginx 재시작(service파일 변경 전)
 
 `sudo systemctl restart nginx.service`
 
