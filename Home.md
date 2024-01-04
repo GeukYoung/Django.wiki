@@ -69,7 +69,7 @@ Gunicorn 명령어 (가상환경진입 후)
 
 `(mysite) ubuntu@jumpto:~/projects/mysite$ gunicorn --bind unix:/tmp/gunicorn.sock config.wsgi:application`
 
-Gunicorn 재시작
+Nginx 재시작(service파일 변경 후, mysite는 설정한 파일명)
 
 `sudo systemctl stop mysite.service`
 
