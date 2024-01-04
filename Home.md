@@ -65,4 +65,14 @@ https://sqlitebrowser.org/dl/
 
 Gunicorn 명령어 (가상환경진입 후)
 `(mysite) ubuntu@jumpto:~/projects/mysite$ gunicorn --bind 0:8000 config.wsgi:application`
+
 `(mysite) ubuntu@jumpto:~/projects/mysite$ gunicorn --bind unix:/tmp/gunicorn.sock config.wsgi:application'
+
+Gunicorn 재시작
+`sudo systemctl stop mysite.service`
+`sudo systemctl restart mysite.service`
+`sudo systemctl status mysite.service`
+
+Nginx 재시작
+`sudo systemctl restart nginx.service`
+`sudo systemctl status nginx.service`
